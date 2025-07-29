@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Scraped data (refreshable via src/scrape_extend.py)
+data/raw/
+data/clean/
+
+# Trained model artifacts (regenerable from scripts)
+results/*.joblib
+results/*.parquet
